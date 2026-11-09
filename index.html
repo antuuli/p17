@@ -95,6 +95,8 @@ tbody td.c-name { min-width: 8em; }
 .io-out { color: var(--fg); }
 .io-both { color: var(--warn); }
 .io-na { color: var(--muted); font-weight: 400; }
+.paid { display: flex; flex-direction: column; gap: 1px; margin-top: 5px; font-size: 12.5px; font-weight: 700; color: var(--yes); line-height: 1.3; }
+.paid .small { font-weight: 400; color: var(--muted); }
 .entry { display: inline-flex; flex-direction: column; gap: 2px; padding: 3px 8px; border-radius: 6px; font-size: 13px; line-height: 1.3; }
 .e-yes { background: var(--yes-bg); color: var(--yes); font-weight: 600; }
 .e-prev { background: var(--hint-bg); color: var(--fg); }
@@ -276,7 +278,7 @@ footer p { margin: 0; }
   <header>
     <div class="eyebrow">Nummelan Palloseura · Pojat 2017 (P9 → P10 / U10)</div>
     <h1>NuPS P17 Tournaments</h1>
-    <p class="sub">Tournaments with a series for boys born 2017, October 2026 to August 2027. Details were collected 1.10.2026 and rechecked 4.11.2026 from torneopal.fi, GameResultsOnline and the organizers' own sites. Check the organizer's page before you register.</p>
+    <p class="sub">Tournaments with a series for boys born 2017, October 2026 to August 2027. Details were collected 1.10.2026 and rechecked 9.11.2026 from torneopal.fi, GameResultsOnline and the organizers' own sites. Check the organizer's page before you register.</p>
   </header>
 
   <nav class="tabs" role="tablist" aria-label="Views">
@@ -421,7 +423,7 @@ const T = [
     city:"Helsinki", venue:"Halls in Jätkäsaari, Käpylä, Lauttasaari, Myllypuro",
     levels:"Eliitti, Kilpa, Haaste, Harraste", fmt:["5v5","7v7"], fmtText:"<b>5v5</b> all levels · Eliitti also <b>7v7</b>",
     match:"5v5 1×20 min · 7v7 1×25 min", games:"18 (5v5) · 10 (7v7)", fee:"€329 (5v5) · €499 (7v7)",
-    dl:[{text:"Mostly full", warn:true}],
+    dl:[{text:"Full · all P2017 series full", warn:true}],
     nups:{s:"no"}, fck:{s:"unknown"}, url:"https://talviliiga.torneopal.fi/", url2:"https://talviliiga.com/sarjat/", st:"ok" },
 
   { id:"p-shortsiturnaus", name:"P2017 Shortsiturnaus", io:"in", org:"KEIKA P2017", start:"2026-10-24", city:"Vantaa", venue:"Myyrmäkihalli (indoor)",
@@ -449,10 +451,10 @@ const T = [
     dl:[{text:"Closed"}], nups:{s:"yes",t:"Taso 2 Haaste (NuPS/musta)"}, fck:{s:"unknown"},
     url:"https://espoontalvisarja.torneopal.fi/", st:"ok" },
 
-  { id:"saastopankki-turnaus", name:"Säästöpankki-turnaus", io:"in", org:"HJS Hämeenlinna", start:"2026-11-21", dateNote:"Same day as IIF minicup (NuPS in both)", city:"Hämeenlinna", venue:"Säästöpankki-areena (indoor, ~18 °C)",
+  { id:"saastopankki-turnaus", name:"Säästöpankki-turnaus", io:"in", org:"HJS Hämeenlinna", start:"2026-11-21", dateNote:"Same day as IIF minicup (NuPS in both) · NuPS group games 13:30, 14:30, 15:30, placement game 16:45 or 17:15", city:"Hämeenlinna", venue:"Säästöpankki-areena (indoor, ~18 °C)",
     levels:"Kilpa, Harraste", fmt:["5v5","8v8"], fmtText:"Kilpa <b>8v8</b> · Harraste <b>5v5</b>",
     match:"1×25 min", games:"4 (3 group + 1 placement)", fee:"€245 Kilpa · €195 Harraste",
-    dl:[{text:"See the organizer's page"}], nups:{s:"yes",t:"Kilpa 8v8 (NuPS)"}, fck:{s:"unknown"},
+    dl:[{text:"schedule out"}], nups:{s:"yes",t:"Kilpa 8v8 (NuPS)"}, fck:{s:"unknown"},
     url:"https://talviturnaus.hjs.fi/", st:"ok" },
 
   { id:"iif-minicup", name:"IIF minicup", io:null, org:"Ingå IF", start:"2026-11-21", dateText:"21.11.2026 · 6.2.2027", dateNote:"21.11 is the same day as Säästöpankki-turnaus",
@@ -510,8 +512,8 @@ const T = [
   { id:"kevatturnaus", name:"Kevätturnaus 2027", io:"out", org:"Käpylän Pallo", start:"2027-05-29", end:"2027-05-30", city:"Helsinki", venue:"Käpylän urheilupuisto & KäPa Campus",
     levels:"Elite, Kilpa, Haaste, Harraste", fmt:["5v5","7v7"], fmtText:"<b>5v5</b> · Elite <b>7v7</b>",
     match:"18 min (5v5) · 25 min (7v7)", games:"6", fee:"Early bird: 5v5 €190 · 2 teams €350 · 3 €480 · 4 €600 · Elite €345 (later €220 / €380 / €555 / €700 / €395)",
-    dl:[{text:"Open"},{date:"2026-12-06",label:"early bird ends"},{date:"2027-03-14",label:"registration closes (or when full)"},{date:"2027-05-07",label:"schedule out"}],
-    nups:{s:"yes",t:"Elite 7v7 (NuPS) · Kilpa 7v7 (NuPS/musta) · Harraste 5v5 (NuPS/punainen)"}, fck:{s:"unknown"}, url:"https://kevatturnaus.com/", st:"ok" },
+    dl:[{text:"Open · Kilpa 7v7 full (waiting list)"},{date:"2026-12-06",label:"early bird ends"},{date:"2027-03-14",label:"registration closes (or when full)"},{date:"2027-05-07",label:"schedule out"}],
+    nups:{s:"yes",t:"Elite 7v7 (NuPS) · Kilpa 7v7 (NuPS/musta) · Harraste 5v5 (NuPS/punainen)"}, paid:{sum:880, t:"Elite €345 + Kilpa €345 + Harraste €190"}, fck:{s:"unknown"}, url:"https://kevatturnaus.com/", st:"ok" },
 
   { id:"lohja-cup-op-uusimaa", name:"Lohja Cup (OP Uusimaa)", io:"out", org:"Lohjan Pallo", start:"2027-06-05", dateText:"Early June 2027", dateNote:"2026 was 6–7.6",
     city:"Lohja", venue:"Asemanpelto & Virkkala",
@@ -540,7 +542,7 @@ const T = [
 
   { id:"stadium-turnaus", name:"Stadium-turnaus 2027", io:"out", org:"HJS Hämeenlinna", start:"2027-06-19", end:"2027-06-20", city:"Hämeenlinna", venue:"Pullerin kentät",
     levels:"Kilpa, Harraste", fmt:[], fmtText:"not stated", match:"2×20 min", games:"5", fee:"€195", feeNote:"School lodging €32/person/night · meals €11",
-    dl:[{date:"2026-12-01",label:"registration opens (form already live)"},{date:"2027-04-19",label:"free cancellation ends (approx.)"},{date:"2027-05-24",label:"registration closes"}],
+    dl:[{text:"Open (form live before the planned 1.12 start)"},{date:"2027-04-19",label:"free cancellation ends (approx.)"},{date:"2027-05-24",label:"registration closes"}],
     nups:{s:"notopen"}, fck:{s:"unknown"}, url:"https://kevatturnaus.hjs.fi/", st:"ok" },
 
   { id:"kesa-aura-cup", name:"Kesä Aura Cup 2027", io:"out", org:"FC TPS", start:"2027-07-02", end:"2027-07-04", city:"Turku", venue:"Kupittaa, Veritas Stadion, Urheilupuisto",
@@ -618,8 +620,8 @@ const T = [
     url:"https://grifktalviliiga.torneopal.fi/", st:"ok", isNew:true },
 
   { id:"hjk-7v7-syysturnaus", name:"HJK 7v7 Syysturnaus", io:"out", org:"HJK", start:"2026-11-14", city:"Helsinki", venue:"Pajamäki (artificial turf)",
-    levels:"Taso 1 Kilpa (invitation), Haaste", fmt:["7v7"], fmtText:"<b>7v7</b>", match:"1×20 min", games:"—", fee:"€120",
-    dl:[{date:"2026-10-18",label:"registration closes"},{text:"Kilpa 6"}], nups:{s:"no"}, fck:{s:"unknown"},
+    levels:"Taso 1 Kilpa (invitation), Haaste", fmt:["7v7"], fmtText:"<b>7v7</b>", match:"1×20 min", games:"5 Kilpa · 4 Haaste", fee:"€120",
+    dl:[{date:"2026-10-18",label:"registration closes"},{text:"Kilpa 6 · schedule out (13:00–17:30)"}], nups:{s:"no"}, fck:{s:"unknown"},
     url:"https://www.hjk-j.fi/palvelut/7v7-turnaukset/", st:"ok", isNew:true },
 
   { id:"njs-minarit", name:"NJS Minarit 2026–27", io:"in", org:"Nurmijärven JS · single days", start:"2026-11-14", end:"2027-04-11", dateText:"14.11 · 5.12 · 9.1 · 30.1 · 6.3 · 10.4", dateNote:"",
@@ -669,8 +671,8 @@ const T = [
 
   { id:"helsingin-liiga", io:"out", name:"HJK Helsingin Liiga 2027", org:"HJK · new league", start:"2027-04-01", end:"2027-10-15", dateNote:"Schedules out 1.3.2027",
     city:"Helsinki", venue:"—",
-    levels:"Top 2 levels only", fmt:["7v7"], fmtText:"<b>7v7</b> for 2017", match:"—", games:"—", fee:"—",
-    dl:[{date:"2026-11-01",label:"registration opens"},{date:"2027-01-15",label:"registration closes"},{text:"Aimed at Helsinki clubs"}], nups:{s:"notopen"}, fck:{s:"unknown"},
+    levels:"Kilpa+, Kilpa, Haaste, Harraste", fmt:["7v7"], fmtText:"<b>7v7</b> for 2017", match:"—", games:"—", fee:"—",
+    dl:[{date:"2026-11-17",label:"registration opens (by 17:00)"},{date:"2027-01-17",label:"registration closes"},{text:"Aimed at Helsinki clubs"}], nups:{s:"notopen"}, fck:{s:"unknown"},
     url:"https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/helsingin-liiga/", st:"ok", isNew:true },
 
   { id:"uudenmaan-junioriliiga", io:"out", name:"Uudenmaan junioriliiga", org:"JäPS, KP-75, TuPS · weekday league", start:"2027-04-15", dateText:"Spring–autumn 2027", dateNote:"Thursdays · 2026 final tournament 26–27.9",
@@ -693,7 +695,7 @@ const T = [
   { id:"talvi-vantaa-cup", io:"in", name:"Talvi Vantaa Cup 2027", org:"VJS", start:"2027-02-06", dateText:"6.2.2027 · 5–7.3.2027", dateNote:"U10 5v5 on Sat 6.2 · 7v7 Kilpa in March",
     city:"Vantaa", venue:"Aktia Areena & Myyrmäki-halli (indoor)",
     levels:"Taso 2–3 (5v5) · Kilpa invitation (7v7)", fmt:["5v5","7v7"], fmtText:"Taso 2–3 <b>5v5</b> · Kilpa <b>7v7</b>", match:"5v5 1×25 · 7v7 2×18 min", games:"4 (5v5) · 5 (7v7)", fee:"5v5 €149 early · €170 · 7v7 €380",
-    dl:[{date:"2026-10-31",label:"early bird ends (5v5)"},{date:"2026-12-31",label:"free cancellation ends (6.2)"}], nups:{s:"yes",t:"6.2 Taso 2 (NuPS/Musta)"}, fck:{s:"unknown"},
+    dl:[{date:"2026-10-31",label:"early bird ends (5v5)"},{date:"2026-12-31",label:"free cancellation ends (6.2)"}], nups:{s:"yes",t:"6.2 Taso 2 (NuPS/Musta)"}, paid:{sum:149, t:"NuPS/musta, Taso 2"}, fck:{s:"unknown"},
     url:"https://talvivantaacup.torneopal.fi/", st:"ok", isNew:true },
   { id:"kjs-kevat-cup", io:"out", name:"KJS Kevät Cup 2027", org:"Karkkilan Jalkapalloseura", start:"2027-05-06", dateNote:"Thursday (Ascension Day)",
     city:"Karkkila", venue:"Harjun tekonurmi (turf)",
@@ -705,12 +707,12 @@ const T = [
     levels:"P2016 Kilpa, Haaste, Harraste", fmt:["8v8"], fmtText:"<b>8v8</b>", match:"25 min", games:"4", fee:"€225",
     dl:[{text:"Full"}], nups:{s:"yes",t:"P2016 Haaste (NuPS P17, playing up)"}, fck:{s:"unknown"},
     url:"https://www.fudisturnaus.com/t/fenno-optiikka-rosenstrom-cup-p2016", st:"ok", isNew:true },
-  { id:"sarkanniemi-cup", io:"both", ioNote:"Turf fields + Pirkkahalli", name:"Särkänniemi Cup", org:"TPV, Tampere", start:"2027-06-24", end:"2027-06-27", dateText:"Late June 2027 (≈ 24–27.6)", dateNote:"Every late June · 2026 (40th edition) was 25–28.6",
+  { id:"sarkanniemi-cup", io:"both", ioNote:"Turf fields + Pirkkahalli", name:"Särkänniemi Cup", org:"TPV, Tampere", start:"2027-07-01", end:"2027-07-04", dateNote:"Date from the organizer's Facebook · P10 played Thu–Sat in 2026, so likely 1–3.7 · same weekend as Kesä Aura Cup",
     city:"Tampere", venue:"Ahvenisjärvi, Kauppi, Pirkkahalli",
     levels:"Kilpa, Haaste, Harraste (2026 P10)", fmt:["8v8"], fmtText:"P10 <b>8v8</b> (2026)", match:"2×20 min", games:"min 6", fee:"—",
     feeNote:"School lodging, hotels, buses and meals (€12) available",
-    dl:[{text:"2026: registration closed 27.5, free cancellation until 30.5"}], nups:{s:"no",t:"2026: no"}, fck:{s:"unknown"},
-    url:"https://sarkanniemicup.torneopal.fi/", st:"est", isNew:true },
+    dl:[{text:"Registration opens early November 2026"},{text:"2026: closed 27.5, free cancellation until 30.5"}], nups:{s:"no",t:"2026: no"}, fck:{s:"unknown"},
+    url:"https://sarkanniemicup.torneopal.fi/", st:"ok", isNew:true },
   { id:"espoonlahti-cup", io:"out", name:"Espoonlahti Cup 2027", org:"EPS (Espoon Palloseura)", start:"2027-05-08", end:"2027-05-09", dateNote:"2nd weekend of May · same weekend as Viikingit Kevätfestivaalit",
     city:"Espoo", venue:"Espoonlahden urheilupuisto turf (metro Espoonlahti)",
     levels:"Kilpa, Haaste, Harraste (12 each)", fmt:["5v5","7v7"], fmtText:"Kilpa <b>7v7</b> · Haaste/Harraste <b>5v5</b>", match:"1×25 min", games:"5", fee:"7v7 €200 early · €230 · 5v5 €150 early · €180",
@@ -763,10 +765,12 @@ function ioCell(t) {
   const label = { in:"Indoor", out:"Outdoor", both:"Both" }[t.io] || "—";
   return `<span class="io io-${t.io || "na"}">${label}</span>${t.ioNote ? `<div class="small">${esc(t.ioNote)}</div>` : ""}`;
 }
-function entryCell(e) {
+// paid: fee already paid by NuPS ({sum, t}), shown under the entry status.
+function entryCell(e, paid) {
   const label = { yes:"Entered", prev:"Not yet", no:"No", notopen:"Not open yet", unknown:"Unknown" }[e.s];
   const body = e.s === "prev" ? esc(e.t) : `${label}${e.t ? `<span class="small">${esc(e.t)}</span>` : ""}`;
-  return `<span class="entry e-${e.s}">${body}</span>`;
+  const pd = paid ? `<span class="paid">✓ Paid €${paid.sum}${paid.t ? `<span class="small">${esc(paid.t)}</span>` : ""}</span>` : "";
+  return `<span class="entry e-${e.s}">${body}</span>${pd}`;
 }
 function statusBadge(t) {
   const isPast = d(t.end || t.start) < TODAY;
@@ -806,7 +810,7 @@ function render() {
       <td data-label="Guaranteed games" class="num">${esc(t.games)}</td>
       <td data-label="Fee / team"><div>${wb(esc(t.fee))}</div>${t.feeNote ? `<div class="small">${esc(t.feeNote)}</div>` : ""}</td>
       <td data-label="Registration deadline">${wb(dlCell(t))}</td>
-      <td data-label="NuPS entered">${wb(entryCell(t.nups))}</td>
+      <td data-label="NuPS entered">${wb(entryCell(t.nups, t.paid))}</td>
       
     </tr>`);
   }
@@ -852,7 +856,7 @@ function setupFilters() {
 
 // ---------- Season plan (maintained in this file; ask Claude to update) ----------
 const PLAN_TARGET = 5;
-const PLAN_UPDATED = "4.11.2026";
+const PLAN_UPDATED = "9.11.2026";
 // status: "base" = decided, "maybe" = shortlist
 const PLAN = {
  "helsinki-cup": {
@@ -933,7 +937,7 @@ const PLAN = {
  },
  "sarkanniemi-cup": {
   "status": "maybe",
-  "note": "Overnight trip to Tampere, about 170 km. Expected Thu–Sun ≈ 24–27.6.2027. In 2026 P10 had Kilpa, Haaste and Harraste at 8v8, 2×20 min, at least 6 games; P8–P11 played only Friday morning on Särkänniemi day so teams can visit the park. School lodging, hotels and buses through the tournament. Fee not shown yet."
+  "note": "Overnight trip to Tampere, about 170 km. Confirmed for 1–4.7.2027 (P10 likely Thu–Sat 1–3.7), the same weekend as Kesä Aura Cup. Registration opens in early November 2026. In 2026 P10 had Kilpa, Haaste and Harraste at 8v8, 2×20 min, at least 6 games; P8–P11 played only Friday morning on Särkänniemi day so teams can visit the park. School lodging, hotels and buses through the tournament. Fee not shown yet."
  },
  "espoonlahti-cup": {
   "status": "base",
@@ -992,7 +996,7 @@ function card(t, p) {
       <dt>Games</dt><dd>${esc(t.games)} · ${esc(t.match)}</dd>
       <dt>Fee / team</dt><dd>${wb(esc(t.fee))}</dd>
       <dt>Deadline</dt><dd>${wb(dlCell(t))}</dd>
-      <dt>NuPS now</dt><dd>${wb(entryCell(t.nups))}</dd>
+      <dt>NuPS now</dt><dd>${wb(entryCell(t.nups, t.paid))}</dd>
       ${HISTORY[t.id] ? `<dt>History</dt><dd>${esc(HISTORY[t.id])}</dd>` : ""}
     </dl>
     ${p.note ? `<p class="pnote">${esc(p.note)}</p>` : ""}
@@ -1001,7 +1005,7 @@ function card(t, p) {
 // Entry fees per team: [format, early-bird fee, standard fee]. Order: NuPS, NuPS/musta, NuPS/valkoinen.
 const ROSTER = { "5v5": 7, "7v7": 10, "8v8": 11, "4v4": 7 };
 const COSTS = {
-  "kevatturnaus": { teams: [["5v5",160,185],["5v5",160,185],["5v5",160,185]], note: "club price €480 for 3 teams until 6.12.2026, then €555" },
+  "kevatturnaus": { teams: [["7v7",345,345],["7v7",345,345],["5v5",190,190]], note: "Elite 7v7 (NuPS), Kilpa 7v7 (NuPS/musta), Harraste 5v5 (NuPS/punainen)" },
   "porvoo-cup": { teams: [["5v5",120,180],["5v5",120,180],["5v5",120,180]], note: "early bird until 31.12.2026" },
   "kesa-aura-cup": { teams: [["7v7",380,380],["5v5",380,380],["5v5",380,380]], note: "Kilpa 7v7; the third team also plays Haaste 5v5 (no Harraste series)" },
   "helsinki-cup": { teams: [["5v5",395,415],["5v5",395,415],["5v5",395,415]], note: "early bird until 31.12.2026" },
@@ -1019,7 +1023,7 @@ const EXTRA_COSTS = [
 ];
 const eur = (n, dec = 0) => "€" + n.toLocaleString("fi-FI", { minimumFractionDigits: dec, maximumFractionDigits: dec }).replace(/\u00a0/g, " ");
 function renderCosts(base) {
-  const rows = base.filter(x => COSTS[x.t.id]).map(({ t }) => ({ name: t.name.replace(/ 20\d\d$/, ""), ...COSTS[t.id] }));
+  const rows = base.filter(x => COSTS[x.t.id]).map(({ t }) => ({ name: t.name.replace(/ 20\d\d$/, ""), paid: !!t.paid, ...COSTS[t.id] }));
   const tot = [0,0,0], totStd = [0,0,0], pp = [0,0,0], ppStd = [0,0,0];
   const body = rows.map(c => {
     if (c.span) return `<tr><td><b>${esc(c.name)}</b><span class="pp small">${esc(c.note)}</span></td><td colspan="4" class="small" style="text-align:center">${esc(c.span)}</td></tr>`;
@@ -1030,7 +1034,7 @@ function renderCosts(base) {
       return `<td class="n">${eur(early)}${std !== early ? ` <span class="small">(${eur(std)})</span>` : ""}<span class="pp">${fmt} · ${eur(early / ROSTER[fmt], 2)}/player</span></td>`;
     }).join("");
     const sum = c.teams.reduce((a, x) => a + (x ? x[1] : 0), 0);
-    return `<tr><td><b>${esc(c.name)}</b><span class="pp small">${esc(c.note)}</span></td>${cells}<td class="n"><b>${eur(sum)}</b></td></tr>`;
+    return `<tr><td><b>${esc(c.name)}</b>${c.paid ? `<span class="tag base">paid</span>` : ""}<span class="pp small">${esc(c.note)}</span></td>${cells}<td class="n"><b>${eur(sum)}</b></td></tr>`;
   }).join("");
   const T3 = tot.reduce((a, b) => a + b, 0), T3s = totStd.reduce((a, b) => a + b, 0);
   document.getElementById("costs").innerHTML = `<thead><tr><th>Tournament</th><th class="n">NuPS</th><th class="n">NuPS/musta</th><th class="n">NuPS/valkoinen</th><th class="n">All 3 teams</th></tr></thead>
@@ -1042,7 +1046,7 @@ function renderCosts(base) {
     <div class="k"><b>${eur(pp[0], 0)}</b><span>Per player, NuPS (5v5 = 7, 7v7 = 10, 8v8 = 11 players)</span></div>
     <div class="k"><b>${eur(pp[1], 0)}</b><span>Per player, NuPS/musta</span></div>
     <div class="k"><b>${eur(pp[2], 0)}</b><span>Per player, NuPS/valkoinen</span></div>`;
-  document.getElementById("costnote").textContent = "Entry fees only. Travel, meals and tournament passes are not included. Series and leagues (GrIFK Talviliiga, Espoon Talvisarja, PEP Futsal liiga, Länsi-Uudenmaan liiga, Palloliitto) aren't included. Per-player shares assume 7 players in a 5v5 team, 10 in a 7v7 team and 11 in an 8v8 team. Kevätturnaus and Pingviini Cup assume all three teams in 5v5; an Elite 7v7 place costs €345–395.";
+  document.getElementById("costnote").textContent = "Entry fees only. Travel, meals and tournament passes are not included. Series and leagues (GrIFK Talviliiga, Espoon Talvisarja, PEP Futsal liiga, Länsi-Uudenmaan liiga, Palloliitto) aren't included. Per-player shares assume 7 players in a 5v5 team, 10 in a 7v7 team and 11 in an 8v8 team. Kevätturnaus shows the fees already paid (its third team is NuPS/punainen). Pingviini Cup assumes all three teams in 5v5.";
 }
 const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const OVERNIGHT = new Set(["sarkanniemi-cup","kesa-aura-cup","heinacup","kokkola-cup","kuopio-cup"]);
