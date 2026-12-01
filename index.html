@@ -278,7 +278,7 @@ footer p { margin: 0; }
   <header>
     <div class="eyebrow">Nummelan Palloseura · Pojat 2017 (P9 → P10 / U10)</div>
     <h1>NuPS P17 Tournaments</h1>
-    <p class="sub">Tournaments with a series for boys born 2017, October 2026 to August 2027. Details were collected 1.10.2026 and rechecked 18.11.2026 from torneopal.fi, GameResultsOnline and the organizers' own sites. Check the organizer's page before you register.</p>
+    <p class="sub">Tournaments with a series for boys born 2017, October 2026 to August 2027. Details were collected 1.10.2026 and rechecked 1.12.2026 from torneopal.fi, GameResultsOnline and the organizers' own sites. Check the organizer's page before you register.</p>
   </header>
 
   <nav class="tabs" role="tablist" aria-label="Views">
@@ -332,7 +332,7 @@ footer p { margin: 0; }
   <footer>
     <p><b>Status badges.</b> "Confirmed" means the organizer has published the 2026–27 edition. "Based on 2026" means only last year's edition was found, so dates, formats and fees may change. Palloliitto's 2027 format changes mean some P10 series move between 5v5, 7v7 and 8v8.</p>
     <p><b>The NuPS column</b> comes from the published team lists on 23.10.2026. "2026:" shows where the team played last year's edition as P9. "Not open" means registration hasn't started, so no list exists yet.</p>
-    <p><b>Left out:</b> small distant one-day events (MP Mikkeli, Rauma, Vaasa, Nivala, Seinäjoki), invitation-only academy cups (HJK Cup, Ilves Cup), and tournaments with no 2017 boys series (Hyvinkää Kevätturnaus and 5v5 Eloturnaus, Alandia Cup, FC Honka Kevätturnaus for U10, NuPS's own Lapin Kumi Cup).</p>
+    <p><b>Left out:</b> small distant one-day events (MP Mikkeli, Rauma, Vaasa, Nivala, Seinäjoki), invitation-only academy cups (HJK Cup, Ilves Cup), and tournaments with no 2017 boys series (Hyvinkää Kevätturnaus and 5v5 Eloturnaus, Alandia Cup, Järvenpää Cup (youngest series 2016), NuPS's own Lapin Kumi Cup).</p>
     <p><b>About this page.</b> Unofficial planning page made by NuPS P17 team staff for our own season planning. It is not affiliated with Palloliitto or the tournament organizers, and details can change: always check the organizer's page before registering.</p>
     <p><b>Privacy.</b> No cookies, analytics or tracking. Fonts are included in the page, so nothing is loaded from Google. The page is hosted on GitHub Pages, which keeps its own server logs. Only team names are shown, no player information.</p>
   </footer>
@@ -466,12 +466,12 @@ const T = [
   { id:"kinkunsulatusturnaus", name:"Kinkunsulatusturnaus", io:"in", org:"TuPS", start:"2027-01-06", dateText:"6.1.2027 (expected)", dateNote:"First held 6.1.2026 (P7–P9 only)",
     city:"Tuusula", venue:"Tekova Areena (indoor)",
     levels:"Kilpa, Haaste, Harraste (2026)", fmt:["5v5"], fmtText:"<b>5v5</b>", match:"25 min", games:"3", fee:"€135 (€145 after Oct) in 2026",
-    dl:[{text:"Not published · 2026 only had P7–P9, a P10 series isn't certain · TuPS merges into a new club from 11/2026"}],
+    dl:[{text:"Not published · 2026 only had P7–P9, a P10 series isn't certain · TuPS football is part of PKKU from 1.11.2026"}],
     nups:{s:"prev",t:"2026: Kilpa + Haaste"}, fck:{s:"unknown"}, url:"https://kinkunsulatusturnaus.torneopal.fi/", st:"est" },
 
   { id:"talvi-aura-cup", name:"Talvi Aura Cup 2027", io:"in", org:"FC TPS", start:"2027-01-10", city:"Turku", venue:"Impivaaran jalkapallohalli (indoor)",
     levels:"Kilpa, Haaste", fmt:["5v5"], fmtText:"<b>5v5</b>", match:"20 min", games:"6", fee:"€150",
-    dl:[{text:"See the organizer's page"}], nups:{s:"no"}, fck:{s:"unknown"},
+    dl:[{text:"Full"}], nups:{s:"no"}, fck:{s:"unknown"},
     url:"https://talviauracup2027.torneopal.fi/", st:"ok" },
 
   { id:"hjk-talviturnaus", name:"HJK Talviturnaus 2027", io:"in", org:"HJK", start:"2027-01-30", city:"Helsinki", venue:"Töölö kuplahalli (indoor)",
@@ -530,7 +530,7 @@ const T = [
   { id:"porvoo-cup", name:"Porvoo Cup 2027", io:"out", org:"FC Futura Juniorit", start:"2027-06-12", dateNote:"5v5 series on Saturday",
     city:"Porvoo", venue:"Hamari, Kokonniemi, Uusimaa Areena…",
     levels:"Kilpa, Haaste, Harraste", fmt:["5v5"], fmtText:"<b>5v5</b>", match:"1×20 min", games:"4 (group games, no playoffs)", fee:"€120 early bird · then €180",
-    dl:[{date:"2026-12-31",label:"early bird ends"},{date:"2027-04-03",label:"free cancellation ends (approx.)"}], nups:{s:"no"}, fck:{s:"unknown"},
+    dl:[{text:"Open"},{date:"2026-12-31",label:"early bird ends"},{date:"2027-04-03",label:"free cancellation ends (approx.)"}], nups:{s:"no"}, fck:{s:"unknown"},
     url:"https://porvoocup.torneopal.fi/", st:"ok" },
 
   { id:"vantaa-cup", io:"both", ioNote:"Myyrmäki hall + fields", name:"Vantaa Cup 2027", org:"VJS", start:"2027-06-19", dateText:"19.6.2027 (5v5) · 2–4.7.2027 (7v7)", dateNote:"U10 Taso 3 5v5 plays Saturday 19.6",
@@ -542,7 +542,7 @@ const T = [
 
   { id:"stadium-turnaus", name:"Stadium-turnaus 2027", io:"out", org:"HJS Hämeenlinna", start:"2027-06-19", end:"2027-06-20", city:"Hämeenlinna", venue:"Pullerin kentät",
     levels:"Kilpa, Harraste", fmt:[], fmtText:"not stated", match:"2×20 min", games:"5", fee:"€195", feeNote:"School lodging €32/person/night · meals €11",
-    dl:[{text:"Open (form live before the planned 1.12 start)"},{date:"2027-04-19",label:"free cancellation ends (approx.)"},{date:"2027-05-24",label:"registration closes"}],
+    dl:[{text:"Open"},{date:"2027-04-19",label:"free cancellation ends (approx.)"},{date:"2027-05-24",label:"registration closes"}],
     nups:{s:"notopen"}, fck:{s:"unknown"}, url:"https://kevatturnaus.hjs.fi/", st:"ok" },
 
   { id:"kesa-aura-cup", name:"Kesä Aura Cup 2027", io:"out", org:"FC TPS", start:"2027-07-02", end:"2027-07-04", city:"Turku", venue:"Kupittaa, Veritas Stadion, Urheilupuisto",
@@ -555,7 +555,7 @@ const T = [
     city:"Helsinki / Espoo / Vantaa", venue:"Multiple fields",
     levels:"Kilpa, Yleinen, Harraste · Trophy", fmt:["5v5","7v7"], fmtText:"<b>5v5</b> · Trophy <b>7v7</b>",
     match:"2×15 min", games:"6 group games (5v5)", fee:"€415 (€395 early) · Trophy €450 (€430 early)", feeNote:"Includes 10 tournament passes",
-    dl:[{date:"2026-12-31",label:"early bird ends"},{date:"2027-04-30",label:"registration closes"}],
+    dl:[{text:"Open"},{date:"2026-12-31",label:"early bird ends"},{date:"2027-04-30",label:"registration closes"}],
     nups:{s:"prev",t:"2026: 2× Yleinen + Harraste"}, fck:{s:"unknown"},
     url:"https://helsinkicup.fi/turnausinfo/sarjat-ja-hinnat/", st:"ok" },
 
@@ -565,18 +565,18 @@ const T = [
     dl:[{date:"2027-04-30",label:"registration closes"}], nups:{s:"no"}, fck:{s:"unknown"},
     url:"https://www.kokkolacup.fi/", st:"ok" },
 
-  { id:"tikkurila-cup", name:"Tikkurila Cup", io:"out", org:"TiPS", start:"2027-07-29", dateText:"Late July 2027", dateNote:"2026 was 30.7–2.8",
+  { id:"tikkurila-cup", name:"Tikkurila Cup", io:"out", org:"TiPS", start:"2027-07-30", end:"2027-08-01", dateNote:"Series for 2014–2021 in 5v5 and 8v8 · 2026 filled in 3 hours",
     city:"Vantaa", venue:"Tikkurila",
-    levels:"Kilpa, Yleis, Harraste (2026)", fmt:["5v5","7v7","8v8"], fmtText:"<b>5v5</b> / <b>7v7</b> / <b>8v8</b>", match:"20–25 min", games:"—", fee:"—",
-    dl:[{text:"Not published"}], nups:{s:"no",t:"2026: no"}, fck:{s:"unknown"},
-    url:"https://tikkurilacup.torneopal.fi/", st:"est" },
+    levels:"Kilpa, Yleis, Harraste (2026)", fmt:["5v5","7v7","8v8"], fmtText:"<b>5v5</b> / <b>7v7</b> / <b>8v8</b>", match:"20–25 min", games:"—", fee:"Free (after 30.4 a cancellation fee of €100–500)",
+    dl:[{date:"2026-12-07",label:"registration opens"},{date:"2027-04-30",label:"free cancellation ends"}], nups:{s:"no",t:"2026: no"}, fck:{s:"unknown"},
+    url:"https://www.tikkurilacup.fi/", url2:"https://tikkurilacup.torneopal.fi/", st:"ok" },
 
   { id:"hyvinkaan-eloturnaus", name:"Hyvinkään Eloturnaus 2027", io:"out", org:"HyPS", start:"2027-07-30", end:"2027-08-01", dateNote:"3 games Sat + 3 Sun, optional Fri start",
     city:"Hyvinkää", venue:"Hyvinkää, Rajamäki, Jokela, Riihimäki",
     levels:"Taso 1, Taso 2, Taso 3", fmt:["5v5","7v7"], fmtText:"Taso 1 <b>7v7</b> · Taso 2–3 <b>5v5</b>",
     match:"2×18 min", games:"6", fee:"€269 / €239 (early €229 / €209)", feeNote:"Book 2-night school lodging before 1.1.2027 → team fee free (1 night → −50%). Lodging + meals €80 / €120 per person · transport €25",
     dl:[{date:"2027-01-01",label:"early bird & lodging discount end"},{date:"2027-03-31",label:"free cancellation ends"}],
-    nups:{s:"no"}, fck:{s:"unknown"}, url:"https://eloturnaus.torneopal.fi/", st:"ok" },
+    nups:{s:"yes",t:"Taso 1 7v7 (NuPS) · Taso 2 5v5 (NuPS/musta)"}, fck:{s:"unknown"}, url:"https://eloturnaus.torneopal.fi/", st:"ok" },
 
   { id:"itameri-cup", io:"out", name:"Itämeri Cup 2027", org:"FC HIK", start:"2027-08-01", dateNote:"Event 31.7–1.8 · P10 plays Sunday",
     city:"Hanko", venue:"Rukki Arena (Hangethe Sport Center)",
@@ -587,14 +587,9 @@ const T = [
 
   { id:"kuopio-cup", name:"Kuopio Cup 2027", io:"out", org:"Kuopio Cup", start:"2027-08-06", end:"2027-08-08", city:"Kuopio", venue:"—",
     levels:"Taso 1, Taso 2–3", fmt:["5v5","7v7"], fmtText:"Taso 1 <b>7v7</b> · Taso 2–3 <b>5v5</b>", match:"—", games:"—", fee:"€319 (early €249)", feeNote:"School lodging + meals €119 (2 nights) / €79 (1 night) per person",
-    dl:[{date:"2027-01-14",label:"early bird ends"},{date:"2027-06-01",label:"registration closes (or when full)"}], nups:{s:"no"}, fck:{s:"unknown"},
+    dl:[{text:"Open"},{date:"2027-01-14",label:"early bird ends"},{date:"2027-06-01",label:"registration closes (or when full)"}], nups:{s:"no"}, fck:{s:"unknown"},
     url:"https://kuopiocup.torneopal.fi/", st:"ok" },
 
-  { id:"jarvenpaa-cup", name:"Järvenpää Cup", io:"out", org:"Järvenpää", start:"2027-08-21", end:"2027-08-22", dateText:"21–22.8.2027", dateNote:"2027 date on the site; series still from 2026 · 2026 was 8.8, one day",
-    city:"Järvenpää", venue:"—",
-    levels:"Harraste only (2026)", fmt:["8v8"], fmtText:"<b>8v8</b> (2026)", match:"2×15 min", games:"min 4", fee:"€150 (2026)",
-    dl:[{text:"Not published"}], nups:{s:"no",t:"no 2017 series in 2026"}, fck:{s:"unknown"},
-    url:"https://jarvenpaacup.torneopal.fi/", st:"est" },
 
   { id:"pingviini-cup", name:"Pingviini Cup 2027", io:"out", org:"Käpylän Pallo", start:"2027-08-14", end:"2027-08-15", city:"Helsinki", venue:"Vallilanlaakso, Käpylä",
     levels:"Elite, Kilpa, Haaste, Harraste", fmt:["5v5","7v7"], fmtText:"Elite <b>7v7</b> · others <b>5v5</b>",
@@ -629,7 +624,7 @@ const T = [
     levels:"Kilpa, Haaste, Harraste", fmt:["5v5"], fmtText:"<b>5v5</b>", match:"1×25 min", games:"3 per day", fee:"€100 per day",
     dl:[{text:"Open · full: 13.12 Haaste, 7.2 Haaste, 10.4 Harraste, 11.4 Haaste · 17.1 Haaste nearly full · free cancellation 30 days before"}], nups:{s:"no"}, fck:{s:"unknown"},
     url:"https://njsminarit.torneopal.fi/", st:"ok", isNew:true },
-  { id:"pep-futsal-liiga", io:"in", name:"PEP Autotrio-Liiga (futsal) 2026–27", org:"Pohjois-Espoon Ponsi · futsal series, formerly PEP Futsal liiga", start:"2026-10-24", end:"2027-03-20", dateText:"24.10 · 28.11 · 16.1 · 6.2 · 13.3 · 20.3", dateNote:"Saturdays, 4 days per team",
+  { id:"pep-futsal-liiga", io:"in", name:"PEP Autotrio-Liiga (futsal) 2026–27", org:"Pohjois-Espoon Ponsi · futsal series, formerly PEP Futsal liiga", start:"2026-10-24", end:"2027-03-20", dateText:"24.10 · 28.11 · 16.1 · 6.2 · 13.3 · 20.3", dateNote:"Saturdays, 4 days per team · 6.2: NuPS/punainen 10:10–11:28, NuPS/musta 16:50–18:08",
     city:"Espoo", venue:"Kalajärven koulu, Hiirisuontie 1 (school hall)",
     levels:"Taso 1, Taso 2 (4 teams each)", fmt:[], fmtText:"<b>4v4</b> futsal (3 + GK)", match:"1×18 or 2×14 min", games:"12 (3 per day)", fee:"—",
     dl:[{text:"Closed · season under way"}], nups:{s:"yes",t:"Taso 1 (NuPS/Musta), Taso 2 (NuPS/Punainen)"}, fck:{s:"unknown"},
@@ -640,11 +635,11 @@ const T = [
     dl:[{text:"Invitation only · ask Käpylä United", warn:true}], nups:{s:"no"}, fck:{s:"unknown"},
     url:"https://www.kapylaunited.fi/u10u11turnaus/", st:"ok", isNew:true },
 
-  { id:"united-kevatturnaus", io:"out", name:"Käpylä United Kevätturnaus", org:"Käpylä United & Talviliiga", start:"2027-05-15", dateText:"May 2027 (≈ 15–16.5)", dateNote:"3rd weekend of May every year · each team plays one day",
+  { id:"united-kevatturnaus", io:"out", name:"Käpylä United Kevätturnaus", org:"Käpylä United & Talviliiga", start:"2027-05-15", end:"2027-05-16", dateNote:"Eliitti and Haaste play Sat 15.5, Kilpa and Harraste Sun 16.5 · each team plays one day",
     city:"Helsinki", venue:"Turf fields: Käpylä, Myllypuro, Lassila, Tali, Oulunkylä, Tapuli",
-    levels:"Eliitti, Kilpa, Haaste, Harraste (2026)", fmt:["7v7","8v8"], fmtText:"<b>8v8</b> · Eliitti <b>7v7</b> (2026)", match:"—", games:"4–5 in one day", fee:"2026: €149 · 2 teams €279 · 3 €389 · Eliitti €179",
-    dl:[{text:"Not published"}], nups:{s:"no",t:"2026: no"}, fck:{s:"unknown"},
-    url:"https://kevatturnaus.fi/", st:"est", isNew:true },
+    levels:"Eliitti, Kilpa, Haaste, Harraste", fmt:["5v5","7v7"], fmtText:"Eliitti/Kilpa <b>7v7</b> · Haaste/Harraste <b>5v5</b>", match:"7v7 1×25 · 5v5 1×18 min", games:"4–5 in one day", fee:"Eliitti €189 · Kilpa €159 · Haaste/Harraste €109",
+    dl:[{text:"Open"}], nups:{s:"no",t:"2026: no"}, fck:{s:"unknown"},
+    url:"https://kevatturnaus.fi/", url2:"https://unitedkevatturnaus.torneopal.fi/", st:"ok", isNew:true },
 
   { id:"united-syysturnaus", io:"out", name:"Käpylä United Syysturnaus", org:"Käpylä United & Talviliiga", start:"2027-09-04", dateText:"Early Sept 2027", dateNote:"2026 was 5–6.9 and 12–13.9 · each team plays one day",
     city:"Helsinki", venue:"Turf fields: Käpylä, Oulunkylä, Tali, Lassila, Myllypuro",
@@ -695,14 +690,14 @@ const T = [
   { id:"talvi-vantaa-cup", io:"in", name:"Talvi Vantaa Cup 2027", org:"VJS", start:"2027-02-06", dateText:"6.2.2027 · 5–7.3.2027", dateNote:"U10 5v5 on Sat 6.2 · 7v7 Kilpa in March",
     city:"Vantaa", venue:"Aktia Areena & Myyrmäki-halli (indoor)",
     levels:"Taso 2–3 (5v5) · Kilpa invitation (7v7)", fmt:["5v5","7v7"], fmtText:"Taso 2–3 <b>5v5</b> · Kilpa <b>7v7</b>", match:"5v5 1×25 · 7v7 2×18 min", games:"4 (5v5) · 5 (7v7)", fee:"5v5 €149 early · €170 · 7v7 €380",
-    dl:[{date:"2026-10-31",label:"early bird ends (5v5)"},{date:"2026-12-31",label:"free cancellation ends (6.2)"}], nups:{s:"yes",t:"6.2 Taso 2 (NuPS/Musta)"}, paid:{sum:149, t:"NuPS/musta, Taso 2"}, fck:{s:"unknown"},
+    dl:[{date:"2026-10-31",label:"early bird ends (5v5)"},{date:"2026-12-31",label:"free cancellation ends (6.2)"},{text:"6.2 schedule not out yet"}], nups:{s:"yes",t:"6.2 Taso 2 (NuPS/Musta)"}, paid:{sum:149, t:"NuPS/musta, Taso 2"}, fck:{s:"unknown"},
     url:"https://talvivantaacup.torneopal.fi/", st:"ok", isNew:true },
   { id:"kjs-kevat-cup", io:"out", name:"KJS Kevät Cup 2027", org:"Karkkilan Jalkapalloseura", start:"2027-05-06", dateNote:"Thursday (Ascension Day)",
     city:"Karkkila", venue:"Harjun tekonurmi (turf)",
     levels:"Haaste, Harraste", fmt:[], fmtText:"not stated", match:"—", games:"—", fee:"—",
     dl:[{text:"Open"}], nups:{s:"no"}, fck:{s:"unknown"},
     url:"https://www.gameresultsonline.com/karkkilan-jalkapalloseura/kjs-kevat-cup-2027", st:"ok", isNew:true },
-  { id:"rosenstrom-cup", io:"in", name:"Fenno Optiikka Rosenström Cup P2016", org:"NuPS · home event", start:"2026-12-12", dateNote:"P2016 tournament; NuPS P17 plays up",
+  { id:"rosenstrom-cup", io:"in", name:"Fenno Optiikka Rosenström Cup P2016", org:"NuPS · home event", start:"2026-12-12", dateNote:"P2016 tournament; NuPS P17 plays up · NuPS P17 (Haaste) at 12:30, 13:30, 14:30, placement game 15:30 or 16:00",
     city:"Nummela", venue:"Auto-Huiput Areena (warm hall)",
     levels:"P2016 Kilpa, Haaste, Harraste", fmt:["8v8"], fmtText:"<b>8v8</b>", match:"25 min", games:"4", fee:"€225",
     dl:[{text:"Full"}], nups:{s:"yes",t:"P2016 Haaste (NuPS P17, playing up)"}, fck:{s:"unknown"},
@@ -733,6 +728,26 @@ const T = [
     levels:"Taso 1, 2, 3", fmt:["5v5"], fmtText:"<b>5v5</b>", match:"25 min", games:"3", fee:"€90",
     dl:[{text:"Open"},{date:"2027-05-22",label:"free cancellation ends (approx., 21 days before)"}], nups:{s:"no"}, fck:{s:"unknown"},
     url:"https://ripskesa.torneopal.fi/", st:"ok", isNew:true },
+  { id:"honka-kevatturnaus", io:"out", name:"FC Honka Stadium Kevätturnaus 2027", org:"FC Honka", start:"2027-04-10", end:"2027-04-11", dateNote:"Two days, about 3 games per day · same weekend as Kultanummiturnaus and NJS Minarit · new: no U10 boys series in 2026",
+    city:"Espoo", venue:"Tapio, Perkkaa, Keski-Espoo (turf)",
+    levels:"Taso 1, 2, 3", fmt:["5v5"], fmtText:"<b>5v5</b>", match:"1×20 min", games:"about 6", fee:"€175 (early €150)",
+    dl:[{text:"Open"},{date:"2026-12-31",label:"early bird ends"},{date:"2027-02-28",label:"registration closes & free cancellation ends"}], nups:{s:"no"}, fck:{s:"unknown"},
+    url:"https://honkakevatturnaus2027.torneopal.fi/", st:"ok", isNew:true },
+  { id:"pps-wapputurnaus", io:"out", name:"PPS Wapputurnaus 2027", org:"PPS", start:"2027-05-02", dateNote:"Sunday · Palloliitto free weekend (week 17)",
+    city:"Vantaa", venue:"Kartanonkosken urheilupuisto",
+    levels:"Kilpa, Haaste, Harraste", fmt:[], fmtText:"not stated", match:"—", games:"—", fee:"—",
+    dl:[{text:"Listed on fudisturnaus · details not published yet"}], nups:{s:"no"}, fck:{s:"unknown"},
+    url:"https://www.fudisturnaus.com/t/pps-wapputurnaus-2027", st:"ok", isNew:true },
+  { id:"valtti-p17-kevatturnaus", io:"in", name:"Valtin P17 kevätturnaus 2027", org:"Valtti", start:"2027-04-24", dateNote:"Saturday · probably boys born 2017 (not stated) · Palloliitto series weekend (week 16)",
+    city:"Helsinki", venue:"Hartwall Sport Areena, Rantakartanontie 14",
+    levels:"Not published", fmt:[], fmtText:"not stated", match:"—", games:"—", fee:"—",
+    dl:[{text:"Listed on fudisturnaus · details not published yet"}], nups:{s:"no"}, fck:{s:"unknown"},
+    url:"https://www.fudisturnaus.com/t/valtin-p17-kevatturnaus", st:"ok", isNew:true },
+  { id:"tunl-coaching-cup", io:"out", name:"TuNL 2017 Coaching Cup 2027", org:"Turun Nappulaliiga (P2017 team)", start:"2027-05-06", dateNote:"Thursday (Ascension Day), same day as KJS Kevät Cup",
+    city:"Turku", venue:"Kupittaan TN, Blomberginaukio 4",
+    levels:"Kilpa (invitation), Haaste", fmt:["7v7"], fmtText:"<b>7v7</b>", match:"1×20 min", games:"min 5 (group + placement)", fee:"€250",
+    dl:[{text:"Register through the organizer · ask about free Kilpa places"}], nups:{s:"no"}, fck:{s:"unknown"},
+    url:"https://www.fudisturnaus.com/t/tunl-2017-x-joni-kauko-coaching-cup", st:"ok", isNew:true },
 ];
 
 const PERIODS = [
@@ -866,7 +881,7 @@ function setupFilters() {
 
 // ---------- Season plan (maintained in this file; ask Claude to update) ----------
 const PLAN_TARGET = 5;
-const PLAN_UPDATED = "18.11.2026";
+const PLAN_UPDATED = "1.12.2026";
 // status: "base" = decided, "maybe" = shortlist
 const PLAN = {
  "helsinki-cup": {
@@ -875,7 +890,7 @@ const PLAN = {
  },
  "hyvinkaan-eloturnaus": {
   "status": "maybe",
-  "note": "Moved back to the shortlist. All three levels (Taso 1 7v7, Taso 2–3 5v5), day trips. Early bird €229 / €209 until 31.12.2026 or until 4 outside teams register. Free cancellation until 31.3.2027."
+  "note": "NuPS (Taso 1) and NuPS/musta (Taso 2) are registered. All three levels (Taso 1 7v7, Taso 2–3 5v5), day trips. Early bird €229 / €209 until 31.12.2026 or until 4 outside teams register. Free cancellation until 31.3.2027."
  },
  "kevatturnaus": {
   "status": "base",
@@ -927,7 +942,7 @@ const PLAN = {
  },
  "united-kevatturnaus": {
   "status": "maybe",
-  "note": "Käpylä United's own spring tournament (not the KäPa Kevätturnaus). 2027 date not published yet."
+  "note": "Käpylä United's own spring tournament (not the KäPa Kevätturnaus). Eliitti and Haaste play Saturday, Kilpa and Harraste Sunday."
  },
  "japs-talviturnaukset": {
   "status": "maybe",
@@ -1093,6 +1108,7 @@ const ENTERED_CAL = [
   { id: "saastopankki-turnaus", label: "Säästöpankki-turnaus (HJS)", who: "NuPS", teams: ["nups"], days: ["2026-11-21"] },
   { id: "iif-minicup", label: "IIF minicup, Inkoo", who: "NuPS P17 / valkoinen", teams: ["valkoinen"], days: ["2026-11-21"] },
   { id: "talvi-vantaa-cup", label: "Talvi Vantaa Cup", who: "NuPS/musta, taso 2", teams: ["musta"], days: ["2027-02-06"] },
+  { id: "hyvinkaan-eloturnaus", label: "Hyvinkään Eloturnaus", who: "NuPS (Taso 1) and NuPS/musta (Taso 2)", teams: ["nups","musta"], days: ["2027-07-31","2027-08-01"] },
   { id: "rosenstrom-cup", label: "Rosenström Cup (P2016)", who: "NuPS P17, playing up", teams: ["p17-up"], days: ["2026-12-12"] },
   { id: "pep-futsal-liiga", label: "PEP Futsal liiga", who: "NuPS/musta, taso 1", teams: ["musta"], days: ["2026-10-24","2026-11-28","2027-02-06","2027-03-20"] },
   { id: "pep-futsal-liiga", label: "PEP Futsal liiga", who: "NuPS/punainen, taso 2", teams: ["punainen"], days: ["2026-11-28","2027-01-16","2027-02-06","2027-03-13"] },
